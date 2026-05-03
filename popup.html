@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Meet Captions Saver</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="popup">
+      <section class="card">
+        <p class="eyebrow">Google Meet</p>
+        <h1>Captions Saver</h1>
+        <p id="statusText" class="status">Checking current tab...</p>
+        <p class="microcopy">Runs only on `meet.google.com` and stores captured text locally in Chrome.</p>
+
+        <div class="button-row">
+          <button id="toggleCapture" class="primary" type="button">Start capture</button>
+          <button id="clearData" class="ghost" type="button">Clear data</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <dl class="stats">
+          <div>
+            <dt>Meeting</dt>
+            <dd id="meetingName">-</dd>
+          </div>
+          <div>
+            <dt>Entries</dt>
+            <dd id="entryCount">0</dd>
+          </div>
+          <div>
+            <dt>Last updated</dt>
+            <dd id="lastUpdated">-</dd>
+          </div>
+        </dl>
+
+        <div class="button-row">
+          <button id="downloadTxt" type="button">Download TXT</button>
+          <button id="downloadJson" type="button">Download JSON</button>
+        </div>
+
+        <p id="hintText" class="hint">
+          Turn on captions in Google Meet first. The extension records visible caption text only.
+        </p>
+      </section>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
